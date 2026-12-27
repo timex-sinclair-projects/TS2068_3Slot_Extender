@@ -6,3 +6,5 @@ Some of the jumper headers have been replaced with slide switches to allow for e
 
 The ts2068ExtenderWideV7.zip file contains the full CircuitStudio project.
 The ExtenderV7.zip file contains only the files required for fabrication (Gerbers, drill and BOM).
+
+The [case](case/README.md) folder has a 3D-printable case designed by Joe VandeZande.
