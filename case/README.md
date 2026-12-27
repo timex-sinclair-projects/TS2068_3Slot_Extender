@@ -17,3 +17,7 @@ repository, which is 139 × 94 mm without the edge connectors.
 ![From above](images/case-top.jpg)
 
 ![The power jack side](images/case-side.jpg)
+
+## Licence
+
+CC0 1.0 (public domain), like the rest of this repository: see [LICENSE](../LICENSE).
